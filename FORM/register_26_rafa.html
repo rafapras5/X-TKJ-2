@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrasi</title>
+</head>
+<body>
+    <form action="contact php" method="POST">
+        <fieldset>
+            <legend>Contact</legend>
+            <p>
+                <label>Nama:</label>
+                <input type="text" nama="name" placeholder="Nama Lengkap..." />
+            </p>
+            <p>
+                <label>Subject:</label>
+                <input type="text" name="Username" placeholder="Username..." />
+            </p>
+             <p>
+                <label>Email:</label>
+                <input type="email" name="email" placeholder="your email..." />
+            </p>
+             <p>
+                <label>Password:</label>
+                <input type="email" name="password" placeholder="password..." />
+            </p>
+             <p>
+                <label>Jenis Kelamin:</label>
+                <label><input type="radio" name="jenis_kelamin" value="Laki-laki" />Laki-laki</label>
+                <label><input type="radio" name="jenis_kelamin" value="Perempuan" />Perempuan</label>
+            </p>
+            <p>
+                <label>Agama</label>
+                <select name="agama">
+                    <option value="islam">Islam</option>
+                    <option value="kristen">Kristen</option>
+                    <option value="hindu">Hindu</option>
+                    <option value="budha">Budha</option>
+                </select>
+            </p>
+            <p>
+                <label>Biografi</label>
+                <textarea name="Biografi"></textarea>
+            </p>
+            <p>
+                <input type="submit" name="sumbit" value="Send..." />
+            </p>
+        </fieldset>
+    </form>
+</body>
+</html>
